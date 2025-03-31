@@ -31,6 +31,15 @@ Then you could try something like this, for keyword multi-string in the domain n
 
 More about this in my Pi-hole repo with regex [here](https://github.com/SystemJargon/pi-hole/regex)
 
+
+----
+
+## regex keywords - domains containing specific words
+
+example of blocking words, elephant, zebra, submarine, orange, lagoon (change this to your own keywords).
+
+```.*(elephant|zebra|submarine|orange|lagoon).*	```
+
 ----
 
 ## Strip sub-domains to root domain (Find)
